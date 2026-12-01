@@ -35,10 +35,10 @@ export default function Home() {
           <div className="absolute inset-0 bg-gradient-to-r from-navy via-transparent to-navy/80" />
         </div>
         <div className="container-site relative flex flex-col items-center pb-24 pt-12 text-center lg:pb-32 lg:pt-20">
-          <div className="mb-6 inline-flex items-center gap-2 rounded-full bg-white/15 px-4 py-1.5 backdrop-blur-md">
+          {/* <div className="mb-6 inline-flex items-center gap-2 rounded-full bg-white/15 px-4 py-1.5 backdrop-blur-md">
             <span className="h-2 w-2 animate-pulse rounded-full bg-mint" />
             <span className="text-[10px] font-bold uppercase tracking-widest sm:text-[11px]">CAAB Certified Operator · AOC #042</span>
-          </div>
+          </div> */}
           <h1 className="mb-4 max-w-4xl text-[36px] font-extrabold leading-[44px] tracking-tight sm:text-5xl lg:text-[56px] lg:leading-[64px]">
             Your Journey.{' '}
             <span className="bg-gradient-to-r from-brand via-[#FB923C] to-sky-soft bg-clip-text text-transparent">
