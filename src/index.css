@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-surface font-sans text-ink antialiased;
+    font-size: 14px;
+  }
+  input[type='number']::-webkit-inner-spin-button,
+  input[type='number']::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+  input[type='number'] {
+    -moz-appearance: textfield;
+  }
+}
+
+@layer components {
+  .container-site {
+    @apply mx-auto w-full max-w-site px-4 sm:px-6;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl font-bold transition-all duration-200 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .btn-primary {
+    @apply btn bg-brand text-white shadow-brand hover:-translate-y-0.5 hover:bg-brand-dark active:translate-y-0;
+  }
+  .btn-dark {
+    @apply btn bg-navy text-white hover:bg-black;
+  }
+  .btn-soft {
+    @apply btn bg-surface-mid text-ink hover:bg-surface-high;
+  }
+  .btn-ghost {
+    @apply btn bg-white text-ink shadow-card hover:bg-surface-low;
+  }
+  .card {
+    @apply rounded-2xl bg-white shadow-card;
+  }
+  .input {
+    @apply w-full rounded-lg bg-white px-4 py-2.5 text-sm font-semibold text-ink shadow-card outline-none ring-sky/30 transition placeholder:font-normal placeholder:text-muted focus:ring-2;
+  }
+  .label {
+    @apply mb-1.5 block text-xs font-medium text-subtle;
+  }
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-widest text-sky;
+  }
+  .section-title {
+    @apply text-[26px] font-extrabold leading-8 tracking-tight text-ink md:text-[32px] md:leading-10;
+  }
+  .badge {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[11px] font-bold;
+  }
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  line-height: 1;
+  user-select: none;
+}
+.icon-fill {
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+  main {
+    padding-top: 0 !important;
+  }
+}
